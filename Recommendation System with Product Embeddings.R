@@ -1,6 +1,5 @@
 
 set.seed(1974)
-# Tu semilla personal - NO CAMBIAR
 # Tamaños muestrales
 n_control <- 54
 n_test <- 40
